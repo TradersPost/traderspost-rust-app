@@ -1,0 +1,12 @@
+{
+    "name": "traderspost-rust-app",
+    "description": "An empty Rust program on TradersPost",
+    "server": {
+        "language": "rust",
+        "folder": ".",
+        "install": ["cargo", "fetch"],
+        "start": ["cargo", "run", "--quiet"],
+        "test": ["cargo", "test"],
+        "nameIn": ["README.md"]
+    }
+}
